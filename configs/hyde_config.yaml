@@ -1,0 +1,91 @@
+# HyDE Configuration File
+# Hypothetical Document Embeddings for RAG Enhancement
+
+hyde:
+  # Core HyDE Settings
+  enabled: true
+  num_documents: 3  # Number of hypothetical documents to generate (2-5 recommended)
+  temperature: 0.75  # LLM temperature for diversity (0.5-0.9)
+  max_tokens: 250  # Maximum tokens per hypothetical document (150-300)
+  model_name: llama3  # Ollama model to use
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+
+  # Cache Configuration
+  cache:
+    enabled: true
+    backend: file  # Options: 'file' or 'redis'
+    ttl: 86400  # Time-to-live in seconds (24 hours)
+    directory: cache/  # Directory for cache files
+    max_size_mb: 100  # Maximum cache size in megabytes
+
+  # Fallback Settings
+  fallback:
+    enabled: true  # Fall back to standard retrieval if HyDE fails
+    timeout: 30  # Generation timeout in seconds
+    max_retries: 2  # Number of retries before fallback
+
+  # Performance Tuning
+  performance:
+    max_concurrent_generations: 3
+    batch_size: 5
+    async_enabled: false  # Enable async generation (experimental)
+
+  # Monitoring & Logging
+  monitoring:
+    log_level: INFO  # DEBUG, INFO, WARNING, ERROR
+    log_file: logs/hyde.log
+    track_metrics: true
+    detailed_logging: false  # Log hypothetical documents (can be verbose)
+
+  # Quality Control
+  quality:
+    min_doc_length: 50  # Minimum length for generated documents
+    max_doc_length: 500  # Maximum length for generated documents
+    hallucination_check: true  # Check for common hallucination patterns
+    
+    # Banned terms (documents containing these are rejected)
+    banned_terms:
+      - minecraft
+      - video game
+      - fortnite
+      - roblox
+      - as an AI
+      - I cannot
+      - I don't know
+
+# Prompt Templates
+prompts:
+  wikihow_template: |
+    You are a WikiHow article writer. Given a question, write a brief, practical WikiHow-style article section that answers it.
+    
+    Question: {query}
+    
+    Write a concise, step-by-step response as if it were from WikiHow. Focus on practical, actionable instructions. Do not include titles or article metadata, just the instructional content.
+    
+    Article:
+
+  survival_template: |
+    You are a survival expert writing for WikiHow. Given a survival-related question, write a practical guide with clear steps.
+    
+    Question: {query}
+    
+    Write a concise survival guide focusing on safety and practicality. Include warnings where appropriate.
+    
+    Guide:
+
+# Feature Flags (for gradual rollout)
+features:
+  a_b_testing: false  # Enable A/B testing
+  traffic_percentage: 100  # Percentage of traffic to route through HyDE (0-100)
+  query_types: all  # Options: 'all', 'how_to_only', 'survival_only'
+
+# Evaluation
+evaluation:
+  enabled: false  # Enable automatic evaluation
+  test_set_path: evaluation/test_queries.json
+  metrics:
+    - recall_at_k
+    - mrr
+    - latency
+  report_frequency: daily  # Options: 'hourly', 'daily', 'weekly'
+

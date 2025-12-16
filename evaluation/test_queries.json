@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "query": "How do I purify water in the wilderness?",
+    "category": "survival",
+    "difficulty": "basic",
+    "expected_topics": ["boiling", "filtration", "chemical treatment", "solar disinfection"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 2,
+    "query": "What's the best way to start a fire without matches?",
+    "category": "survival",
+    "difficulty": "intermediate",
+    "expected_topics": ["friction method", "flint and steel", "bow drill", "tinder"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 3,
+    "query": "How can I build a shelter in the rain?",
+    "category": "survival",
+    "difficulty": "intermediate",
+    "expected_topics": ["waterproofing", "structure", "materials", "location"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 4,
+    "query": "What are the steps to find north without a compass?",
+    "category": "navigation",
+    "difficulty": "basic",
+    "expected_topics": ["sun position", "stars", "moss", "watch method"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 5,
+    "query": "How do I treat a burn in an emergency?",
+    "category": "first_aid",
+    "difficulty": "basic",
+    "expected_topics": ["cooling", "covering", "pain relief", "infection prevention"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 6,
+    "query": "How can I preserve food without refrigeration?",
+    "category": "food_preservation",
+    "difficulty": "intermediate",
+    "expected_topics": ["drying", "smoking", "salting", "canning"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 7,
+    "query": "What should I do if I encounter a bear?",
+    "category": "wildlife_safety",
+    "difficulty": "intermediate",
+    "expected_topics": ["bear spray", "making noise", "backing away", "playing dead"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 8,
+    "query": "How do I make rope from natural materials?",
+    "category": "crafting",
+    "difficulty": "advanced",
+    "expected_topics": ["plant fibers", "twisting", "braiding", "strength testing"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 9,
+    "query": "What are the signs of hypothermia and how do I treat it?",
+    "category": "first_aid",
+    "difficulty": "intermediate",
+    "expected_topics": ["symptoms", "warming", "dry clothing", "warm drinks"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 10,
+    "query": "How can I find and identify edible plants in the forest?",
+    "category": "foraging",
+    "difficulty": "advanced",
+    "expected_topics": ["identification", "safety tests", "common edibles", "poisonous lookalikes"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 11,
+    "query": "What's the process for making clean drinking water from a stream?",
+    "category": "survival",
+    "difficulty": "basic",
+    "expected_topics": ["pre-filtration", "boiling", "settling", "storage"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 12,
+    "query": "How do I perform CPR correctly?",
+    "category": "first_aid",
+    "difficulty": "intermediate",
+    "expected_topics": ["chest compressions", "rescue breaths", "compression rate", "hand placement"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 13,
+    "query": "What are the best knots for survival situations?",
+    "category": "survival_skills",
+    "difficulty": "basic",
+    "expected_topics": ["bowline", "clove hitch", "square knot", "taut-line hitch"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 14,
+    "query": "How can I signal for help in a wilderness emergency?",
+    "category": "survival",
+    "difficulty": "basic",
+    "expected_topics": ["smoke signals", "mirror signals", "ground-to-air signals", "whistle"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 15,
+    "query": "What should I include in a wilderness survival kit?",
+    "category": "preparation",
+    "difficulty": "basic",
+    "expected_topics": ["fire starter", "water purification", "knife", "first aid", "shelter"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 16,
+    "query": "How do I navigate using the stars at night?",
+    "category": "navigation",
+    "difficulty": "intermediate",
+    "expected_topics": ["north star", "southern cross", "constellations", "time estimation"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 17,
+    "query": "What's the best way to splint a broken bone?",
+    "category": "first_aid",
+    "difficulty": "intermediate",
+    "expected_topics": ["immobilization", "padding", "securing", "checking circulation"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 18,
+    "query": "How can I make a fishing hook from natural materials?",
+    "category": "crafting",
+    "difficulty": "advanced",
+    "expected_topics": ["bone", "wood", "thorns", "shaping techniques"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 19,
+    "query": "What are the steps to safely cross a river?",
+    "category": "survival",
+    "difficulty": "intermediate",
+    "expected_topics": ["route selection", "timing", "crossing technique", "safety precautions"],
+    "relevant_doc_ids": []
+  },
+  {
+    "id": 20,
+    "query": "How do I recognize and treat dehydration?",
+    "category": "first_aid",
+    "difficulty": "basic",
+    "expected_topics": ["symptoms", "rehydration", "prevention", "electrolytes"],
+    "relevant_doc_ids": []
+  }
+]
+

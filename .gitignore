@@ -1,0 +1,41 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs (keep the folder, ignore contents except structure)
+logs/*.log
+
+# Build
+dist/
+build/
+*.egg-info/
+
+
+# Video files
+*.mov
+*.mp4
+*.avi
+*.mkv
